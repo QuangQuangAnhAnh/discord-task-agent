@@ -1,0 +1,9 @@
+# Listener (agent.listener)
+# - Nếu LISTENER_IS_SELFBOT=true  → cài discord.py-self (⚠️ selfbot, vi phạm ToS Discord):
+discord.py-self>=2.0
+# - Nếu LISTENER_IS_SELFBOT=false → gỡ dòng trên, dùng discord.py như bot:
+# discord.py>=2.3,<3
+python-dotenv>=1.0
+
+# LƯU Ý: discord.py và discord.py-self CÙNG import tên `discord` → xung đột.
+# Chạy listener và bot ở HAI virtualenv riêng.

@@ -1,0 +1,3 @@
+# Bot "bộ não" (agent.bot) — dùng discord.py chính thức
+discord.py>=2.3,<3
+python-dotenv>=1.0
